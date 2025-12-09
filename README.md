@@ -1,4 +1,4 @@
-# Repoaitory KINK
+# Repository KINK
 # About MEE
 Nama: Rasya Deniasyah Muhammad
 Nim:  1252002007
